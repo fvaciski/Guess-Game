@@ -1,0 +1,22 @@
+# IntelliJ IDEA
+.idea/
+*.iml
+
+# Build folders
+out/
+target/
+bin/
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Java compiled files
+*.class
+
+# Temporary files
+*.tmp
+*.swp
